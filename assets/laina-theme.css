@@ -450,7 +450,17 @@
 }
 
 .laina-theme .product__media-item .media {
-  background: #fff;
+  background: transparent;
+  box-shadow: none;
+}
+
+.laina-theme .product-media-container,
+.laina-theme .product-media-container .media,
+.laina-theme .product-media-container .product__modal-opener,
+.laina-theme .product__media-item,
+.laina-theme .product__media-wrapper .media {
+  background: transparent;
+  border: 0;
   box-shadow: none;
 }
 
@@ -621,6 +631,42 @@
 .laina-theme .product-grid-container > .collection,
 .laina-theme .template-search__results.collection {
   border-radius: var(--laina-radius-xl);
+}
+
+@media screen and (min-width: 990px) {
+  .laina-theme .product--large:not(.product--no-media) .product__media-wrapper {
+    max-width: 62%;
+    width: calc(62% - var(--grid-desktop-horizontal-spacing) / 2);
+  }
+
+  .laina-theme .product--large:not(.product--no-media) .product__info-wrapper {
+    max-width: 38%;
+    width: calc(38% - var(--grid-desktop-horizontal-spacing) / 2);
+  }
+
+  .laina-theme .product--stacked .product__media-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.4rem;
+    padding-right: 0;
+  }
+
+  .laina-theme .product--stacked .product__media-item,
+  .laina-theme .product--stacked .product__media-item:first-child,
+  .laina-theme .product--stacked .product__media-item--full {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0;
+  }
+
+  .laina-theme .product--stacked .slider-buttons,
+  .laina-theme .product--stacked .slider-counter,
+  .laina-theme .product--stacked .thumbnail-slider,
+  .laina-theme .product--stacked .thumbnail-list,
+  .laina-theme .product--stacked .slider-button,
+  .laina-theme .product--stacked .thumbnail__badge {
+    display: none !important;
+  }
 }
 
 .laina-theme .laina-results-shell {
