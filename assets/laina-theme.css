@@ -557,20 +557,40 @@
 }
 
 .laina-theme .header-wrapper {
-  background: rgb(var(--laina-color-warm));
+  background: #fff;
   backdrop-filter: none;
+  border-bottom: 1px solid rgba(var(--laina-color-border), 0.72);
 }
 
 .laina-theme .header {
-  border: 1px solid rgba(var(--laina-color-border), 0.66);
+  border: 0;
   border-radius: 0;
   background: #fff;
   box-shadow: none;
 }
 
+.laina-theme .shopify-section-header-sticky .header-wrapper,
+.laina-theme .shopify-section-header-sticky .header {
+  background: #fff;
+  backdrop-filter: none;
+  opacity: 1;
+}
+
 .laina-theme .header__menu-item,
 .laina-theme .header__icon {
   color: rgb(var(--laina-color-ink));
+}
+
+@media screen and (min-width: 990px) {
+  .laina-theme .header__inline-menu .header__menu-item,
+  .laina-theme .header__inline-menu .header__menu-item span {
+    font-family: var(--font-heading-family);
+    font-style: var(--font-heading-style);
+    font-weight: var(--font-heading-weight);
+    font-size: 1.35rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
 }
 
 .laina-theme .menu-drawer {
