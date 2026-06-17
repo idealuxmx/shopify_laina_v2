@@ -163,7 +163,8 @@
 .laina-theme .image-with-text__content,
 .laina-theme .multicolumn-card,
 .laina-theme .laina-catalog-nav__card,
-.laina-theme .laina-catalog-nav__card--fallback {
+.laina-theme .laina-catalog-nav__card--fallback,
+.laina-theme .collection-hero {
   background: transparent;
   border-color: transparent;
   box-shadow: none;
@@ -210,6 +211,24 @@
   margin-bottom: 1.2rem;
 }
 
+.laina-theme .collection-hero__text-wrapper,
+.laina-theme .laina-results-toolbar,
+.laina-theme .facets-wrapper,
+.laina-theme .facet-filters,
+.laina-theme .facets__form-vertical,
+.laina-theme .facets__summary,
+.laina-theme .facets__label,
+.laina-theme .pagination-wrapper {
+  text-align: left;
+}
+
+.laina-theme .collection-hero__title,
+.laina-theme .laina-results-toolbar .title {
+  font-family: var(--font-heading-family);
+  font-style: var(--font-heading-style);
+  font-weight: 400;
+}
+
 .laina-theme .collection-hero__description,
 .laina-theme .template-search__header p {
   max-width: 72rem;
@@ -234,6 +253,11 @@
 .laina-theme .multicolumn-list,
 .laina-theme .laina-catalog-nav__grid {
   gap: clamp(1.8rem, 2.4vw, 3.2rem);
+}
+
+.laina-theme .laina-results-shell + .facets-vertical .product-grid-container .product-grid {
+  column-gap: clamp(2.4rem, 2.8vw, 4rem);
+  row-gap: clamp(3.2rem, 3.4vw, 4.8rem);
 }
 
 .laina-theme .laina-catalog-nav {
@@ -630,7 +654,7 @@
 .laina-theme .facets-vertical-sort,
 .laina-theme .product-grid-container > .collection,
 .laina-theme .template-search__results.collection {
-  border-radius: var(--laina-radius-xl);
+  border-radius: 0;
 }
 
 @media screen and (min-width: 990px) {
@@ -677,10 +701,11 @@
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(30rem, 0.9fr);
   gap: 2.4rem;
-  padding: 2.4rem 2.8rem;
-  border: 1px solid rgba(var(--laina-color-border), 0.76);
-  border-radius: var(--laina-radius-lg);
-  background: #fff;
+  padding: 1.2rem 0 2.8rem;
+  border: 0;
+  border-bottom: 1px solid rgba(var(--laina-color-border), 0.76);
+  border-radius: 0;
+  background: transparent;
   box-shadow: none;
 }
 
@@ -703,19 +728,18 @@
   color: rgb(var(--laina-color-ink));
 }
 
-.laina-theme .facets-wrapper,
-.laina-theme .product-grid-container > .collection,
-.laina-theme .template-search__results.collection {
-  padding: 3.2rem;
-  border: 1px solid rgba(var(--laina-color-border), 0.76);
-  background: #fff;
+.laina-theme .laina-results-shell + .facets-vertical .facets-wrapper,
+.laina-theme .laina-results-shell + .facets-vertical .product-grid-container > .collection {
+  padding: 0;
+  border: 0;
+  background: transparent;
   box-shadow: none;
 }
 
 .laina-theme .facets-vertical {
   display: grid;
   grid-template-columns: minmax(24rem, 28rem) minmax(0, 1fr);
-  gap: 2.4rem;
+  gap: clamp(3.2rem, 4vw, 5.6rem);
   align-items: start;
 }
 
@@ -743,13 +767,146 @@
 }
 
 .laina-theme .facets-container {
-  gap: 1.4rem;
+  gap: 1.8rem;
+}
+
+.laina-theme .facet-filters__label,
+.laina-theme .facets__heading,
+.laina-theme .facets__summary-label {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.laina-theme .facet-filters__field .select,
+.laina-theme .mobile-facets__sort .select {
+  background: #fff;
+  box-shadow: none;
+}
+
+.laina-theme .facet-filters__sort,
+.laina-theme .facet-filters__field .select__select,
+.laina-theme .mobile-facets__sort .select__select {
+  min-height: 4.8rem;
+  border: 1px solid rgba(var(--laina-color-border), 0.76);
+  background: #fff;
+  box-shadow: none;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.laina-theme .facets__summary {
+  padding: 1.2rem 0;
+  border-top: 1px solid rgba(var(--laina-color-border), 0.72);
+}
+
+.laina-theme .facets__label,
+.laina-theme .facet-checkbox {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.laina-theme .facets__label.active,
+.laina-theme .facets-layout-grid--image .facets__label.active,
+.laina-theme .facets-layout-grid--image .facets__label:has(:focus-visible) {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.laina-theme .active-facets,
+.laina-theme .active-facets-vertical-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.laina-theme .active-facets__button,
+.laina-theme .active-facets__button-remove {
+  text-decoration: none;
+}
+
+.laina-theme .active-facets__button-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 4rem;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid rgba(var(--laina-color-border), 0.76);
+  border-radius: 0;
+  background: #fff;
+  color: rgb(var(--laina-color-ink));
+  box-shadow: none;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.laina-theme .active-facets__button-remove {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.laina-theme .collection-hero__image-container,
+.laina-theme .collection-hero__image-container.media,
+.laina-theme .laina-results-shell + .facets-vertical .product-grid-container .card,
+.laina-theme .laina-results-shell + .facets-vertical .product-grid-container .card__media .media {
+  background: transparent;
+  border: 0;
 }
 
 .laina-theme .collection-hero__image-container {
-  border-radius: var(--laina-radius-lg);
+  border-radius: 0;
   overflow: hidden;
   box-shadow: none;
+}
+
+.laina-theme .laina-results-shell + .facets-vertical .product-grid-container .product-card-wrapper .card {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.laina-theme .laina-results-shell + .facets-vertical .product-grid-container .product-card-wrapper .card__content {
+  padding-bottom: 0;
+}
+
+.laina-theme .laina-results-shell + .facets-vertical .product-grid-container .product-card-wrapper .card__information {
+  padding: 1.8rem 0 0;
+}
+
+.laina-theme .pagination-wrapper {
+  margin-top: 4.8rem;
+}
+
+.laina-theme .pagination__list {
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+.laina-theme .pagination__item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 4.8rem;
+  min-height: 4.8rem;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid rgba(var(--laina-color-border), 0.76);
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.laina-theme .pagination__item--current {
+  background: rgb(var(--laina-color-ink));
+  border-color: rgb(var(--laina-color-ink));
+  color: #fff;
+}
+
+.laina-theme .pagination__item-arrow .svg-wrapper {
+  width: 1.4rem;
+  height: 1.4rem;
 }
 
 .laina-theme .collection-hero__image-container img {
