@@ -837,9 +837,10 @@
 .laina-theme .footer {
   position: relative;
   overflow: hidden;
-  border-top: 1px solid rgba(var(--laina-color-border), 0.76);
-  background: rgb(var(--laina-color-ink));
-  color: rgba(255, 255, 255, 0.88);
+  border-top: 1px solid #e5e5e5;
+  background: rgb(var(--laina-color-warm));
+  box-shadow: none;
+  color: rgb(var(--laina-color-ink));
 }
 
 .laina-theme .footer a,
@@ -847,6 +848,9 @@
 .laina-theme .footer .footer-block__details-content,
 .laina-theme .footer .copyright__content a {
   color: inherit;
+  font-family: var(--font-body-family);
+  font-style: var(--font-body-style);
+  font-weight: var(--font-body-weight);
 }
 
 .laina-theme .footer__hero {
@@ -855,25 +859,31 @@
   gap: 1.8rem;
   margin-bottom: 2.4rem;
   padding: 3.6rem;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 0;
   border-radius: 0;
-  background: rgba(255, 255, 255, 0.06);
+  background: transparent;
+  box-shadow: none;
 }
 
 .laina-theme .footer__hero-copy {
   display: grid;
   gap: 1.4rem;
+  text-align: left;
 }
 
 .laina-theme .footer__hero-copy .laina-pdp__eyebrow {
-  color: rgba(255, 255, 255, 0.88);
-  background: rgba(255, 255, 255, 0.1);
+  color: rgb(var(--laina-color-ink));
+  background: rgba(var(--laina-color-warm), 1);
 }
 
 .laina-theme .footer__hero-copy h2,
 .laina-theme .footer .footer-block__heading,
 .laina-theme .footer .footer-block__newsletter .footer-block__heading {
-  color: #fff !important;
+  color: rgb(var(--laina-color-ink)) !important;
+  font-family: var(--font-heading-family);
+  font-style: var(--font-heading-style);
+  font-weight: 400;
+  text-align: left;
 }
 
 .laina-theme .footer__hero-text,
@@ -881,7 +891,11 @@
 .laina-theme .footer .footer-block__details-content,
 .laina-theme .footer .rte,
 .laina-theme .footer .copyright__content {
-  color: rgba(255, 255, 255, 0.84) !important;
+  color: rgba(var(--laina-color-ink), 0.82) !important;
+  font-family: var(--font-body-family);
+  font-style: var(--font-body-style);
+  font-weight: var(--font-body-weight);
+  text-align: left;
 }
 
 .laina-theme .footer__hero-actions {
@@ -891,9 +905,9 @@
 }
 
 .laina-theme .footer__hero-actions .button--secondary {
-  border-color: rgba(255, 255, 255, 0.24);
-  color: #fff;
-  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(var(--laina-color-ink), 0.16);
+  color: rgb(var(--laina-color-ink));
+  background: #fff;
 }
 
 .laina-theme .footer__hero-highlights {
@@ -905,20 +919,27 @@
 .laina-theme .footer-block,
 .laina-theme .laina-footer__newsletter {
   padding: 2.4rem;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 0;
   border-radius: 0;
-  background: rgba(255, 255, 255, 0.07);
+  background: transparent;
+  box-shadow: none;
+  text-align: left;
 }
 
 .laina-theme .footer__hero-card h3 {
   margin: 0 0 0.8rem;
-  color: #fff;
+  color: rgb(var(--laina-color-ink));
+  font-family: var(--font-heading-family);
+  font-style: var(--font-heading-style);
+  font-weight: 400;
   font-size: 1.8rem;
+  text-align: left;
 }
 
 .laina-theme .footer__hero-card p {
   margin: 0;
-  color: rgba(255, 255, 255, 0.84);
+  color: rgba(var(--laina-color-ink), 0.82);
+  text-align: left;
 }
 
 .laina-theme .footer__content-top {
@@ -932,23 +953,45 @@
 }
 
 .laina-theme .footer .field__input {
-  background: rgba(255, 255, 255, 0.12);
-  color: #fff;
-  border-color: rgba(255, 255, 255, 0.28);
+  background: #fff;
+  color: rgb(var(--laina-color-ink));
+  border-color: #e5e5e5;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .laina-theme .footer .field__label {
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(var(--laina-color-ink), 0.72);
 }
 
 .laina-theme .footer__content-bottom {
   margin-top: 1.4rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid #e5e5e5;
 }
 
 .laina-theme .footer .footer__content-top,
 .laina-theme .footer .footer__content-bottom-wrapper {
   padding-inline: 0;
+}
+
+.laina-theme .footer .field,
+.laina-theme .footer-block__newsletter,
+.laina-theme .footer__column,
+.laina-theme .footer__column--info,
+.laina-theme .footer__copyright,
+.laina-theme .footer__follow-on-shop,
+.laina-theme .footer__list-social,
+.laina-theme .footer-block__brand-info {
+  text-align: left;
+}
+
+.laina-theme .footer .newsletter-form__button,
+.laina-theme .footer .field__button {
+  border-radius: 0;
+  box-shadow: none;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: rgb(var(--laina-color-ink));
 }
 
 .laina-theme .laina-pdp-grid {
