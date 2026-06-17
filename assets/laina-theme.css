@@ -159,6 +159,47 @@
   padding-block: clamp(4.8rem, 7vw, 8rem);
 }
 
+.laina-theme .rich-text,
+.laina-theme .image-with-text__content,
+.laina-theme .multicolumn-card,
+.laina-theme .laina-catalog-nav__card,
+.laina-theme .laina-catalog-nav__card--fallback {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.laina-theme .rich-text__wrapper,
+.laina-theme .image-with-text__content > *:not(.button),
+.laina-theme .laina-catalog-nav__header,
+.laina-theme .multicolumn .title-wrapper-with-link {
+  max-width: 68rem;
+}
+
+.laina-theme .rich-text__wrapper,
+.laina-theme .image-with-text__content,
+.laina-theme .laina-catalog-nav,
+.laina-theme .multicolumn .title-wrapper-with-link,
+.laina-theme .multicolumn-card,
+.laina-theme .laina-catalog-nav__content {
+  text-align: left;
+}
+
+.laina-theme .rich-text__heading,
+.laina-theme .rich-text .h1,
+.laina-theme .rich-text h1,
+.laina-theme .rich-text h2,
+.laina-theme .image-with-text__heading,
+.laina-theme .image-with-text__content h1,
+.laina-theme .image-with-text__content h2,
+.laina-theme .laina-catalog-nav__header h2,
+.laina-theme .multicolumn .title,
+.laina-theme .multicolumn-card h3 {
+  font-family: var(--font-heading-family);
+  font-style: var(--font-heading-style);
+  font-weight: 400;
+}
+
 .laina-theme .collection-hero__inner {
   align-items: end;
   gap: 3.2rem;
@@ -249,6 +290,16 @@
   display: grid;
   gap: 1rem;
   padding: 3.2rem;
+}
+
+.laina-theme .laina-catalog-nav__content .button,
+.laina-theme .multicolumn-card .button,
+.laina-theme .multicolumn-card .link,
+.laina-theme .image-with-text__content .button,
+.laina-theme .rich-text .button {
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
 }
 
 .laina-theme .product-card-wrapper .card {
@@ -349,6 +400,18 @@
 
 .laina-theme .price {
   color: rgb(var(--laina-color-ink));
+  text-align: left;
+}
+
+.laina-theme .image-with-text__content {
+  align-items: flex-start;
+}
+
+.laina-theme .image-with-text__text,
+.laina-theme .image-with-text__content .rte,
+.laina-theme .multicolumn-card__info,
+.laina-theme .multicolumn-card__info p,
+.laina-theme .multicolumn-card__info .link {
   text-align: left;
 }
 
@@ -827,7 +890,7 @@
 .laina-theme .shopify-section-template--index .rich-text__wrapper,
 .laina-theme .shopify-section-template--index .collection__title,
 .laina-theme .shopify-section-template--index .multicolumn .title-wrapper-with-link {
-  max-width: 76rem;
+  max-width: 68rem;
 }
 
 .laina-theme .shopify-section-template--index .multicolumn-card {
