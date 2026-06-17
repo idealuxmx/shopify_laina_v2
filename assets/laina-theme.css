@@ -991,6 +991,170 @@
   border-top: 1px solid rgba(var(--laina-color-border), 0.72);
 }
 
+.laina-theme .drawer {
+  background: rgba(18, 18, 18, 0.18);
+}
+
+.laina-theme .cart-drawer,
+.laina-theme cart-items,
+.laina-theme #main-cart-footer {
+  background: rgb(var(--laina-color-warm));
+}
+
+.laina-theme .cart-drawer .drawer__inner {
+  padding: 0 2.4rem;
+  border: 0;
+  border-left: 1px solid rgba(var(--laina-color-border), 0.76);
+  background: #fff;
+  box-shadow: none;
+  transition: transform var(--duration-default) ease;
+}
+
+.laina-theme .cart-drawer .drawer__header,
+.laina-theme .cart-drawer .drawer__footer,
+.laina-theme .cart__items,
+.laina-theme .cart__footer {
+  border-color: rgba(var(--laina-color-border), 0.72);
+}
+
+.laina-theme .cart-drawer .drawer__header,
+.laina-theme .cart__footer,
+.laina-theme .title-wrapper-with-link,
+.laina-theme .cart__blocks,
+.laina-theme .totals,
+.laina-theme .cart__ctas,
+.laina-theme .cart-item__details,
+.laina-theme .cart-item__quantity-wrapper,
+.laina-theme .cart-item__price-wrapper,
+.laina-theme .cart-item__totals {
+  text-align: left;
+}
+
+.laina-theme .drawer__heading,
+.laina-theme .cart-items .title,
+.laina-theme .cart__empty-text,
+.laina-theme .cart__login-title,
+.laina-theme .totals__total {
+  font-family: var(--font-heading-family);
+  font-style: var(--font-heading-style);
+  font-weight: 400;
+  text-align: left;
+}
+
+.laina-theme .title-wrapper-with-link,
+.laina-theme .cart__footer,
+.laina-theme .cart__blocks,
+.laina-theme .totals {
+  align-items: start;
+}
+
+.laina-theme .cart__warnings {
+  padding-inline: 0;
+}
+
+.laina-theme .title-wrapper-with-link,
+.laina-theme .cart__footer {
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.laina-theme .cart-item__details > *,
+.laina-theme .cart-item__price-wrapper > *,
+.laina-theme .cart-item__totals .price,
+.laina-theme .cart-item .product-option,
+.laina-theme .cart-item dl,
+.laina-theme .cart-item dd,
+.laina-theme .cart-item dt {
+  text-align: left;
+}
+
+.laina-theme .cart-items *.right,
+.laina-theme .cart-drawer .right {
+  text-align: left;
+}
+
+.laina-theme .cart-item__image-container,
+.laina-theme .cart-item__image,
+.laina-theme .cart-drawer .cart-item__image {
+  border-radius: 0;
+}
+
+.laina-theme .cart-item__image-container,
+.laina-theme .cart-drawer .cart-item__image-container,
+.laina-theme .cart-drawer .cart-item__image {
+  background: transparent;
+  box-shadow: none;
+}
+
+.laina-theme .cart-item__quantity-wrapper,
+.laina-theme .cart-drawer .quantity-popover-container,
+.laina-theme .cart__note .field__input,
+.laina-theme .cart__note .text-area {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.laina-theme .cart-item__quantity-wrapper quantity-input,
+.laina-theme .cart-item__quantity-wrapper .quantity,
+.laina-theme .cart-drawer .quantity-popover-container,
+.laina-theme .cart-drawer .cart-quantity {
+  border-radius: 0;
+  box-shadow: none;
+  background: #fff;
+}
+
+.laina-theme .cart-item__quantity-wrapper .quantity,
+.laina-theme .cart-drawer .cart-quantity {
+  border: 1px solid rgba(var(--laina-color-border), 0.76);
+}
+
+.laina-theme .cart-item__quantity-wrapper .quantity__button,
+.laina-theme .cart-item__quantity-wrapper .quantity__input,
+.laina-theme .cart-drawer .quantity__button,
+.laina-theme .cart-drawer .quantity__input {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.laina-theme .cart-item__quantity-wrapper .quantity__input,
+.laina-theme .cart-drawer .quantity__input {
+  text-align: left;
+}
+
+.laina-theme .cart__checkout-button,
+.laina-theme .cart-notification .button--primary {
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.laina-theme .cart__checkout-button {
+  max-width: none;
+}
+
+.laina-theme .cart__dynamic-checkout-buttons {
+  margin: 0;
+}
+
+.laina-theme .tax-note {
+  margin-inline: 0;
+  text-align: left;
+}
+
+.laina-theme .cart-note__label,
+.laina-theme .cart__note label,
+.laina-theme .cart-items thead th,
+.laina-theme .cart-drawer .cart-items th {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.laina-theme .cart-notification {
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+}
+
 .laina-theme .footer {
   position: relative;
   overflow: hidden;
