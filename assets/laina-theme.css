@@ -432,6 +432,7 @@
 
 .laina-theme .product__info-container {
   padding: clamp(2.4rem, 4vw, 4rem);
+  text-align: left;
 }
 
 .laina-theme .product {
@@ -455,6 +456,10 @@
 
 .laina-theme .product__title {
   margin-bottom: 0.8rem;
+  text-align: left;
+  font-family: var(--font-heading-family);
+  font-style: var(--font-heading-style);
+  font-weight: 400;
 }
 
 .laina-theme .product__title a {
@@ -490,6 +495,17 @@
   text-transform: uppercase;
 }
 
+.laina-theme .product__info-container .price,
+.laina-theme .product__description,
+.laina-theme .product-form__input,
+.laina-theme .product-form__buttons,
+.laina-theme .quantity__label,
+.laina-theme .product__tax,
+.laina-theme .product-form__input .form__label,
+.laina-theme .product-form__input legend {
+  text-align: left;
+}
+
 .laina-theme .laina-pdp__facts {
   display: grid;
   gap: 0.7rem;
@@ -502,6 +518,14 @@
 
 .laina-theme .product-form__buttons {
   max-width: none;
+}
+
+.laina-theme .product-form__buttons .button,
+.laina-theme .product-form__buttons .shopify-payment-button__button,
+.laina-theme .product-form__buttons .shopify-payment-button__button--unbranded {
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
 }
 
 .laina-theme .product-form__input,
@@ -538,7 +562,58 @@
 .laina-theme .quantity,
 .laina-theme .select__select,
 .laina-theme .field__input {
-  border-radius: 1.8rem;
+  border-radius: 0;
+}
+
+.laina-theme .quantity {
+  border-radius: 0;
+}
+
+.laina-theme .quantity__input {
+  text-align: left;
+}
+
+.laina-theme .product-form__input--pill input[type='radio'] + label {
+  border: 1px solid #e5e5e5;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.laina-theme .product-form__input--pill input[type='radio'] + label:before {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.laina-theme .product-form__input--pill input[type='radio']:checked + label {
+  background: rgb(var(--laina-color-ink));
+  border-color: rgb(var(--laina-color-ink));
+  color: #fff;
+}
+
+.laina-theme .product-form__input--pill input[type='radio']:focus-visible + label,
+.laina-theme .product-form__input--pill input[type='radio'].focused + label {
+  box-shadow: none;
+}
+
+.laina-theme .product-form__input--swatch .swatch-input__input + .swatch-input__label,
+.laina-theme .swatch,
+.laina-theme .swatch--square {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.laina-theme .product-form__input--swatch .swatch-input__input + .swatch-input__label {
+  border: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.laina-theme .product-form__input--swatch .swatch-input__input:checked + .swatch-input__label,
+.laina-theme .product-form__input--swatch .swatch-input__input:active + .swatch-input__label {
+  background: rgb(var(--laina-color-warm));
+  border-color: rgb(var(--laina-color-ink));
 }
 
 .laina-theme .facets-wrapper,
